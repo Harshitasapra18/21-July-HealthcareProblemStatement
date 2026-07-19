@@ -14,4 +14,4 @@ A simple Python project for freshers to practise:
 ## Run the Project
 Create a virtual environment:
 ```bash
-python -m venv venv
+python -m venv venv  
